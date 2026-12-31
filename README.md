@@ -1,1 +1,0 @@
-# taqribul-ma-ani
